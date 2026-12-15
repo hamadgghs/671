@@ -35,7 +35,7 @@ renderer.toneMappingExposure = 1.15;
 sceneContainer.appendChild(renderer.domElement);
 
 // ---------- SCENE ----------
-
+const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x77858a);
 scene.fog = new THREE.FogExp2(0x899397, 0.018);
 
