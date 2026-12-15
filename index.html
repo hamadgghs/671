@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#090c10">
+  <title>671 — Tactical Operations</title>
+</head>
+<body>
+  <div id="app">
+    <div id="loading-screen">
+      <div class="loading-logo">671<span>.</span></div>
+      <div class="loading-subtitle">TACTICAL OPERATIONS</div>
+      <div class="loading-track">
+        <div id="loading-progress"></div>
+      </div>
+      <div id="loading-text">INITIALIZING SYSTEM...</div>
+    </div>
+
+    <main id="menu" class="hidden">
+      <header>
+        <div class="brand">671<span>.</span></div>
+        <div class="status"><i></i> SYSTEM ONLINE</div>
+      </header>
+
+      <section class="hero">
+        <div class="eyebrow">MULTIPLAYER TACTICAL FPS</div>
+        <h1>ENTER THE<br><span>COMBAT ZONE.</span></h1>
+        <p>PLAN. AIM. SURVIVE.</p>
+      </section>
+
+      <section class="menu-actions">
+        <button id="training-button" class="primary-button">
+          <span>01 /</span> ENTER TRAINING
+          <b>→</b>
+        </button>
+        <button id="coming-button" class="secondary-button">
+          <span>02 /</span> MULTIPLAYER
+          <b>↗</b>
+        </button>
+      </section>
+
+      <footer>
+        <span>BUILD 0.1.0</span>
+        <span>671 TACTICAL SYSTEMS</span>
+      </footer>
+    </main>
+
+    <section id="game" class="hidden">
+      <div id="game-label">TRAINING ZONE <span>● LIVE</span></div>
+      <div id="crosshair">+</div>
+      <div id="game-message">
+        <h2>TRAINING MODE</h2>
+        <p>Three-dimensional environment initializing...</p>
+        <button id="back-button">EXIT TRAINING</button>
+      </div>
+      <div id="controls-info">WASD / TOUCH CONTROLS — WORK IN PROGRESS</div>
+    </section>
+
+    <div id="scene"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
